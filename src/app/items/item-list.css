@@ -1,0 +1,50 @@
+.items {
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.items__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.items__status {
+  color: #555;
+}
+
+.items__status--error {
+  color: #b3261e;
+}
+
+.items__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.items__item {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5rem;
+}
+
+.items__name {
+  font-weight: 600;
+}
+
+.items__description {
+  color: #444;
+}
+
+.items__date {
+  color: #777;
+  font-size: 0.85rem;
+}
